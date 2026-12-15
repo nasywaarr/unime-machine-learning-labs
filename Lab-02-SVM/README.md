@@ -8,7 +8,7 @@
 | **Assignment** | Lab of 11 November 2026 |
 | **Submitted to** | Prof. Giacomo Fiumara |
 | **Author** | Nasywa Ramadhani, 574106 |
-| **Deliverable** | [`02-Lab_SVM_completed.ipynb`](02-Lab_SVM_completed.ipynb) |
+| **Deliverable** | [`notebook.ipynb`](notebook.ipynb) |
 
 ## Overview
 
