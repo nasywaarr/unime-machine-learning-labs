@@ -8,7 +8,7 @@
 | **Assignment** | Lab of 4 November 2026 |
 | **Submitted to** | Prof. Giacomo Fiumara |
 | **Author** | Nasywa Ramadhani, 574106 |
-| **Deliverable** | [`Notebook.ipynb`](Notebook.ipynb) |
+| **Deliverable** | [`notebook.ipynb`](notebook.ipynb) |
 
 ## Overview
 
@@ -67,7 +67,7 @@ Five conceptual questions (Q1 to Q5), answered in the notebook.
 .
 ├── README.md
 ├── requirements.txt
-└── Notebook.ipynb
+└── notebook.ipynb
 ```
 
 ## Reproducing the results
