@@ -70,17 +70,43 @@ Five conceptual questions (Q1 to Q5), answered in the notebook.
 └── notebook.ipynb
 ```
 
-## Reproducing the results
+## Reproducing the Results
 
-No external data files are needed: both datasets are loaded through `sklearn.datasets`.
+No external datasets are required. Both datasets are loaded directly from `sklearn.datasets`.
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/nasywaarr/ml-lab-polynomial-logistic-regression.git
-cd ml-lab-polynomial-logistic-regression
+git clone https://github.com/nasywaarr/unime-machine-learning-labs.git
+cd unime-machine-learning-labs/Lab-01-Polynomial-Logistic-Regression
+```
+
+Create and activate a virtual environment (optional but recommended):
+
+**Linux/macOS**
+
+```bash
 python -m venv .venv
-source .venv/bin/activate        # on Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-jupyter notebook Notebook.ipynb
+source .venv/bin/activate
+```
+
+**Windows**
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+Install the project dependencies:
+
+```bash
+pip install -r ../requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook notebook.ipynb
 ```
 
 Then select **Kernel → Restart & Run All**.
