@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Course** | Machine Learning, module *Decision Trees* |
-| **Assignment** | Lab of 16 November 2026 |
+| **Assignment** | Lab of 13 November 2026 |
 | **Submitted to** | Prof. Giacomo Fiumara |
 | **Author** | Nasywa Ramadhani, 574106 |
 | **Deliverable** | [`notebook.ipynb`](notebook.ipynb) |
