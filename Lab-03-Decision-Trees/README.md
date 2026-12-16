@@ -125,7 +125,7 @@ pip install -r ../requirements.txt
 Launch Jupyter Notebook:
 
 ```bash
-jupyter notebook 03-Lab_DecisionTrees_completed.ipynb
+jupyter notebook.ipynb
 ```
 
 Then select **Kernel → Restart & Run All**.
