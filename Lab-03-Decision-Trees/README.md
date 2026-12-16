@@ -125,7 +125,7 @@ pip install -r ../requirements.txt
 Launch Jupyter Notebook:
 
 ```bash
-jupyter notebook.ipynb
+jupyter notebook notebook.ipynb
 ```
 
 Then select **Kernel → Restart & Run All**.
