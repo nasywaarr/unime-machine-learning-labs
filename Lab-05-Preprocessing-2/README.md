@@ -72,7 +72,7 @@ Option 2: the sparsity path of an L1 logistic model for C between 0.001 and 1.
 .
 ├── README.md
 ├── requirements.txt
-└── 05-Lab-Preprocessing-2_completed.ipynb
+└── notebook.ipynb
 ```
 
 ## How to run it
@@ -83,7 +83,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/nasywaarr/unime-machine-learning-labs.git
-cd unime-machine-learning-labs/Lab-05-Feature-Transformation-PCA
+cd unime-machine-learning-labs/Lab-05-Preprocessing-2
 ```
 
 Create and activate a virtual environment (optional, but I recommend it):
@@ -111,7 +111,7 @@ pip install -r ../requirements.txt
 Start Jupyter:
 
 ```bash
-jupyter notebook 05-Lab-Preprocessing-2_completed.ipynb
+jupyter notebook notebook.ipynb
 ```
 
 Then choose **Kernel → Restart & Run All**.
