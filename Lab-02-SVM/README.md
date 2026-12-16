@@ -113,7 +113,7 @@ pip install -r ../requirements.txt
 Launch Jupyter Notebook:
 
 ```bash
-jupyter notebook 02-Lab_SVM_completed.ipynb
+jupyter notebook.ipynb
 ```
 
 Then select **Kernel → Restart & Run All**.
