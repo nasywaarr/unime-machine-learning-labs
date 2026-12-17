@@ -1,4 +1,4 @@
-# Machine Learning Lab: Clustering with k-means and DBSCAN
+# Machine Learning Lab: Unsupervised Learning
 
 ![Python](https://img.shields.io/badge/python-3.x-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-orange) ![Jupyter](https://img.shields.io/badge/notebook-Jupyter-informational)
 
