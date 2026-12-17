@@ -1,4 +1,4 @@
-# Machine Learning Lab: Feature Transformation and Dimensionality Reduction
+# Machine Learning Lab: Data Preprocessing
 
 ![Python](https://img.shields.io/badge/python-3.x-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-orange) ![Jupyter](https://img.shields.io/badge/notebook-Jupyter-informational)
 
